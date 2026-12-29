@@ -1,0 +1,58 @@
+{
+  "course": "build-rsa",
+  "language": "cpp",
+  "language_id": 1054,
+  "entrypoint": "main.cpp",
+  "version": 1,
+  "content_hash": "beb0d419ad518930",
+  "lessons": [
+    {
+      "slug": "modular-exp",
+      "tests_hash": "df11519bdf14"
+    },
+    {
+      "slug": "primes",
+      "tests_hash": "eb38b2ba85c9"
+    },
+    {
+      "slug": "extended-gcd",
+      "tests_hash": "3c59807f86c1"
+    },
+    {
+      "slug": "key-gen",
+      "tests_hash": "092a3e4680b6"
+    },
+    {
+      "slug": "encrypt-decrypt",
+      "tests_hash": "3eaf25b3942f"
+    },
+    {
+      "slug": "padding",
+      "tests_hash": "0ac773c2d29a"
+    },
+    {
+      "slug": "oaep",
+      "tests_hash": "8c1696501748"
+    },
+    {
+      "slug": "signing",
+      "tests_hash": "97ebaa2a95ab"
+    },
+    {
+      "slug": "pss",
+      "tests_hash": "4deec8fbc9d8"
+    },
+    {
+      "slug": "attacks",
+      "tests_hash": "0a5da2fb4490"
+    },
+    {
+      "slug": "key-formats",
+      "tests_hash": "b098ee0714c9"
+    },
+    {
+      "slug": "full-rsa",
+      "tests_hash": "c8270b11bce5"
+    }
+  ]
+}
